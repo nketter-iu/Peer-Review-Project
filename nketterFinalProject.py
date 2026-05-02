@@ -137,8 +137,3 @@ with open(output_filename, "w") as file:
         file.write(line + "\n")
 
 print("\nModified program saved as:", output_filename)
-
-
-# Stop Spark Session
-
-spark.stop()
